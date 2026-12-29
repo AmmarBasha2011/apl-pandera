@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة pandera للغة APL
 
 التحقق من بيانات DataFrame. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pandera`.
